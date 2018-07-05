@@ -85,7 +85,7 @@ To support multiple version the DeviceType modified as follows.
 ```json
  "Nam":{
   "Dtp" : "Data Type of Property one of [ 'Boolean' , 'String' , 'Number']",
-  "Typ" : "Property Type one of ['SEN' , 'ACT' , 'MTA' , 'CFG']"
+  "Pyp" : "Property Type one of ['SEN' , 'ACT' , 'MTA' , 'CFG']"
  }
 ``` 
 
